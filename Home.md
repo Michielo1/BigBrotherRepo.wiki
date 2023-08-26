@@ -7,7 +7,7 @@ Here you can find everything you need to know about BigBrother.
 
 ### Table of contents:
 
-* Install guide
+* [Install guide](https://github.com/Michielo1/BigBrotherRepo/wiki/Install-guide)
 * Commands
 * Permissions
 
