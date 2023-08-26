@@ -1,0 +1,112 @@
+# Install guide
+
+Here you can find an install guide for the BigBrother plugin.
+
+***
+
+## Install latest version
+
+You can find the latest version of BigBrother on (SOON) and in this github repository [here](https://github.com/Michielo1/BigBrotherRepo/releases). After having downloaded the jar file, you can upload this in your plugins folder and restart your server. After having done this, a BigBrother folder will have been created in your plugins folder. Let's continue to set it up!
+
+***
+
+## Module Configuration
+
+The config.yml file contains the basic configuration for BigBrother. You will be able to find the different modules, a discord webhook and commands in here.
+
+### ChatControl
+Let's first set up chatcontrol which is in the Modules part of the configuration. It will look similar to this:
+```
+  chatcontrol:
+    enabled: true
+    # Modes: ["Machine Learning", "Hardcoded"]
+    mode: "Machine Learning"
+    discord_alert: true
+    punishment:
+      enabled: true
+      # Modes: ["kick", "mute", "ban", "delete"]
+      mode: "Delete"
+      # Durations are only applicable for the kick, mute and ban mode
+      duration: 10m
+```
+
+First of all we need to decide if we want chatcontrol to be enabled or disabled, we can do this by changing the value of `enabled` to true or false. 
+
+After that we can choose the module `mode`, BigBrother supports both hardcoded chatcontrol and machine learning chatcontrol. Machine learning works with datasets which you can modify or replace. The dataset **ChatModel.csv** will have been generated in `plugins/BigBrother/chatcontrol`. Hardcoded works with a regex system using a list of blocked words. The hardcoded mode will generate **blocked-words.yml** in `plugins/BigBrother/chatcontrol`. 
+
+Please note the standard **ChatModel.csv** was made for English and may falsely flag messages as insults! 
+In this repository you can find the latest **ChatModel.csv** [Here](https://github.com/Michielo1/BigBrotherRepo/blob/master/resources/chatcontrol/ChatModel.csv).
+
+After that there are a number of other configuration options that we can change. the `discord_alert` value decides if a discord log message will be sent through the discord webhook. The `punishment` options are if a player gets caught insulting or swearing and are pretty self-explanatory.
+
+
+### Alt-detection
+
+Next is the alt-detection configuration. This will look similar to this:
+```
+  alt-detection:
+    enabled: true
+    # Modes: ["IP"] (Another mode is being worked on)
+    mode: "IP"
+    discord_alert: true
+    # The punishment will only go in effect when an alt is currently online
+    # This does not prevent the player from having an alt online at a different time
+    punishment:
+      enabled: false
+      # Modes: ["kick", "ban"]
+      mode: "kick"
+      # Durations are only applicable for the mute and ban mode
+      duration: 10m
+```
+
+Many of the same options with the same meanings as in the ChatControl configuration are available such as `enabled`, `discord_alert` and the `punishment` options. Note that for the `mode` option we currently only support *'IP'* so make sure to leave that unchanged. Also note that the `punishment mode` will only be triggered **if another alt is online**.
+
+**NOTE** The alt-detection will get a rework later on, and currently it is not supported to allow 2 or 3 players from the same IP online before triggering the punishment.
+
+### Anti-vpn
+
+Next up is the anti-vpn configuration. 
+```
+  anti-vpn:
+    enabled: true
+    # Modes: ["kauri", "proxycheck"]
+    mode: "kauri"
+    license:
+      # For kauri this is optional, in that case there are a free 20k queries a month
+      # Exceeding the monthly/daily limit can cause errors and means BigBrother is unable to keep anti-vpn functionality working
+      key: ""
+    discord_alert: true
+    punishment:
+      enabled: true
+      # Modes: ["Kick", "ban"]
+      mode: "kick"
+      # Durations are only applicable for the mute and ban mode
+      duration: 10m
+```
+For the options `enabled`, `discord_alert` and the `punishment` options you may need to take a look at the ChatControl part of this guide as these have the same meaning and will not be discussed again. 
+
+For the anti-vpn module we support [KauriVPN](https://funkemunky.cc/shop) and [Proxycheck](https://proxycheck.io/). KauriVPN supports up to 20.000 queries a month for free, so if you do not have that active of a server you may not even have to change the mode. If you need over 20.000 queries a month or want to use proxycheck, you need to set the `mode` setting to the service you would like to use and the `license key` value to your API key.
+
+### Suspicious Behavior
+
+The last module currently available is the suspicious behavior module. This will look similar to:
+```
+  suspicious_behavior:
+    enabled: true
+    # Modes: [Permission] (Another mode is being worked on)
+    mode: "Permission"
+    discord_alert: true
+```
+Currently we only support the **Permission** `mode`. You are unable to set a punishment for this as we blacklist anyone that triggers this. This mode blacklists any IP that tries to log in to a player with OP or the '*' permission. If your server is in `online-mode` you can probably **disable** this module. This is mostly an extra safety buffer for servers that have `online-mode` to `false`.
+
+***
+
+## Webhook configuration
+
+(COMING SOON)
+
+***
+
+## Commands Configuration 
+
+(COMING SOON)
