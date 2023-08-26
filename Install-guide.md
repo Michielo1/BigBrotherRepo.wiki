@@ -15,7 +15,7 @@ In the sidebar you can find the shortcuts to any specific section. If you need h
 
 You can find the latest version of BigBrother on (SOON) and in this github repository [here](https://github.com/Michielo1/BigBrotherRepo/releases). After having downloaded the jar file, you can upload this in your plugins folder and restart your server. After having done this, a BigBrother folder will have been created in your plugins folder. Let's continue to set it up!
 
-**NOTE** if you have any punishments set to `mute` or `ban` you need a supported punishment!
+**NOTE** if you have any punishments set to `mute` or `ban` you need a supported punishment plugins!
 
 Supported punishment plugins:
 * [Litebans](https://www.spigotmc.org/resources/litebans.3715/)
