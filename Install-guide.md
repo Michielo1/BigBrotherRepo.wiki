@@ -17,7 +17,7 @@ You can find the latest version of BigBrother on (SOON) and in this github repos
 
 **NOTE** if you have any punishments set to `mute` or `ban` you need a supported punishment!
 
-Support punishment plugins:
+Supported punishment plugins:
 * [Litebans](https://www.spigotmc.org/resources/litebans.3715/)
 * [AdvancedBans](https://www.spigotmc.org/resources/advancedban.8695/)
 
