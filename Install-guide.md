@@ -6,6 +6,7 @@ There is a lot of content on this page but don't get overwhelmed just quite yet!
 * How to configure all the Modules
 * How to congigure the discord webhook
 * How to configure the commands
+
 In the sidebar you can find the shortcuts to any specific section. If you need help you can always contact support [here](https://discord.gg/hzmjyjEGu9).
 
 ***
