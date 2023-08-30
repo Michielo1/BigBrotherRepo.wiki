@@ -13,7 +13,7 @@ In the sidebar you can find the shortcuts to any specific section. If you need h
 
 ## Install latest version
 
-You can find the latest version of BigBrother on (SOON) and in this github repository [here](https://github.com/Michielo1/BigBrotherRepo/releases). After having downloaded the jar file, you can upload this in your plugins folder and restart your server. After having done this, a BigBrother folder will have been created in your plugins folder. Let's continue to set it up!
+You can find the latest version of BigBrother on [spigot](https://www.spigotmc.org/resources/bigbrother-free-ai-chatfilter-anti-vpn-anti-alt-extra-security.112372/) and in this github repository [here](https://github.com/Michielo1/BigBrotherRepo/releases). After having downloaded the jar file, you can upload this in your plugins folder and restart your server. After having done this, a BigBrother folder will have been created in your plugins folder. Let's continue to set it up!
 
 **NOTE** if you have any punishments set to `mute` or `ban` you need a supported punishment plugins!
 
