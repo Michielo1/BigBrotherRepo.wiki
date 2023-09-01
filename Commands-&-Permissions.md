@@ -8,11 +8,11 @@ Here you can find all the commands and permissions that come with the BigBrother
 
 Anything wrapped in <> is a needed argument.
 
-* /clearchat | Clears the chat for all online players.
-* /altcheck <player> | Gives you a list of known alts of the player.
+* `/clearchat` | Clears the chat for all online players.
+* `/altcheck <player>`` | Gives you a list of known alts of the player.
 
-* /bigbrother whitelist <IP> | Whitelists the IP (bypasses suspicious behavior module)
-* /bigbrother blacklist <IP> | Blacklists the IP (prevents the IP from joining)
+* `/bigbrother whitelist <IP>` | Whitelists the IP (bypasses suspicious behavior module)
+* `/bigbrother blacklist <IP>` | Blacklists the IP (prevents the IP from joining)
 
 
 ## Permissions
