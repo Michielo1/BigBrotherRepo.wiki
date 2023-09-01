@@ -6,7 +6,7 @@ Here you can find out how to modify or create your own dataset that the machine 
 
 ## CSV dataset layout
 
-The CSV dataset layout is extremely easy. If you open it with a standard textmodel it will look somewhat like this:
+The CSV dataset layout is extremely easy. If you open it with a standard text-editor it will look somewhat like this:
 ```
 wtf,0
 was that,0
