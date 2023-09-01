@@ -11,6 +11,9 @@ Anything wrapped in <> is a needed argument.
 * /clearchat | Clears the chat for all online players.
 * /altcheck <player> | Gives you a list of known alts of the player.
 
+* /bigbrother whitelist <IP> | Whitelists the IP (bypasses suspicious behavior module)
+* /bigbrother blacklist <IP> | Blacklists the IP (prevents the IP from joining)
+
 
 ## Permissions
 
@@ -19,7 +22,7 @@ Anything wrapped in <> is a needed argument.
 * bb.altcheck | Gives permission to use /altcheck <player>
 
 ### Admin & Bypass permission (SOON)
-* bb.admin | Gives all bypasses
+* bb.admin | Gives all bypasses & gives access to `/bigbrother whitelist <IP>` and `/bigbrother blacklist <IP>`
 * bb.bypass.chatcontrol | Bypasses chatcontrol checks
 * bb.bypass.vpn | Bypasses vpn checks
 * bb.bypass.alt | Bypasses alt checks
