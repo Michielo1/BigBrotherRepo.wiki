@@ -18,11 +18,13 @@ Anything wrapped in <> is a needed argument.
 ## Permissions
 
 ### Command permissions
-* bb.clearchat | Gives permission to use /clearchat
-* bb.altcheck | Gives permission to use /altcheck <player>
+* bb.clearchat | Gives permission to use `/clearchat`
+* bb.altcheck | Gives permission to use `/altcheck <player>`
+* bb.admin | Gives permission to use `/bigbrother whitelist <IP>`
+* bb.admin | Gives permission to use `/bigbrother blacklist <IP>`
 
 ### Admin & Bypass permission (SOON)
-* bb.admin | Gives all bypasses & gives access to `/bigbrother whitelist <IP>` and `/bigbrother blacklist <IP>`
+* bb.admin | Gives all bypasses
 * bb.bypass.chatcontrol | Bypasses chatcontrol checks
 * bb.bypass.vpn | Bypasses vpn checks
 * bb.bypass.alt | Bypasses alt checks
