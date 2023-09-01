@@ -1,6 +1,8 @@
 # Modifying machine learning chatfilter
 
-Here you can find out how to modify or create your own dataset that the machine learning chatfilter will use. This page assumes your config.yml has the chatcontrol module **enabled** and the mode set to `Machine learning`. This will generate a folder called chatcontrol which contains a file called `ChatModel.csv`. If anything in this file is vague feel free to contact support to walk you through it in easier to understand language!
+Here you can find out how to modify or create your own dataset that the machine learning chatfilter will use. This page assumes your config.yml has the chatcontrol module **enabled** and the mode set to `Machine learning`. This will generate a folder called chatcontrol which contains a file called `ChatModel.csv`. 
+
+**If anything in this file is vague or too advanced feel free to contact support to walk you through it in easier to understand language!**
 
 ## CSV dataset layout
 
