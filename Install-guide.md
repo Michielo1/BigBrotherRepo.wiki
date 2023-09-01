@@ -116,7 +116,15 @@ Currently we only support the **Permission** `mode`. You are unable to set a pun
 
 ## Webhook configuration
 
-(COMING SOON)
+BigBrother has advanced discord logging. In the config.yml the configuration for this will look similar to:
+```
+# Here you can setup a discord webhook to alert you!
+Discord_hook:
+  url: ""
+```
+To create a webhook URL please follow [this](https://support.discord.com/hc/en-us/articles/228383668-Intro-to-Webhooks#:~:text=Once%20you%27ve%20selected%20the%20repo%2C%20go%20into%20the,the%20end%20of%20it.%20Yes%2C%20like%20five-reallys%20important.) article from discord. After having made the discord webhook, you can simply paste the URL into the config.yml url.
+
+Please note that the config.yml has multiple modules that include a `discord_alert` value, we will only send a discord log when one of these modules is triggered and the `discord_alert` is set to `true`.
 
 ***
 
