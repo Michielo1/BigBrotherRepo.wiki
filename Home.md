@@ -7,10 +7,13 @@ Here you can find everything you need to know about BigBrother.
 
 ### Table of contents:
 
+### Basics
 * [Install guide](https://github.com/Michielo1/BigBrotherRepo/wiki/Install-guide)
 * [Commands](https://github.com/Michielo1/BigBrotherRepo/wiki/Commands-&-Permissions#commands)
 * [Permissions](https://github.com/Michielo1/BigBrotherRepo/wiki/Commands-&-Permissions#permissions)
 
+### Advanced
+* [Modifying machine learning chatfilter](https://github.com/Michielo1/BigBrotherRepo/wiki/Modifying-machine-learning-chatfilter)
 
 ***
 
