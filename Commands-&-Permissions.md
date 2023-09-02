@@ -10,6 +10,7 @@ Anything wrapped in <> is a needed argument.
 
 * `/clearchat` | Clears the chat for all online players.
 * `/altcheck <player>` | Gives you a list of known alts of the player.
+* `/ipcheck <player>` | Gives you a list of known IP-addresses of the player.
 
 * `/bigbrother whitelist <IP>` | Whitelists the IP (bypasses suspicious behavior module)
 * `/bigbrother blacklist <IP>` | Blacklists the IP (prevents the IP from joining)
@@ -20,6 +21,7 @@ Anything wrapped in <> is a needed argument.
 ### Command permissions
 * bb.clearchat | Gives permission to use `/clearchat`
 * bb.altcheck | Gives permission to use `/altcheck <player>`
+* bb.ipcheck | Gives permission to use `/ipcheck <player>`
 * bb.admin | Gives permission to use `/bigbrother whitelist <IP>`
 * bb.admin | Gives permission to use `/bigbrother blacklist <IP>`
 
