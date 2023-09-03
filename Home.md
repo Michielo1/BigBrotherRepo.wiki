@@ -19,4 +19,4 @@ Here you can find everything you need to know about BigBrother.
 
 ### Support
 
-You can find support in our Discord server [here](https://discord.gg/hzmjyjEGu9).
+You can find support in our Discord server [here](https://discord.gg/XkDPdEfcQJ).
