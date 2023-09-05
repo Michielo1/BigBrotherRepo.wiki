@@ -14,7 +14,7 @@ Anything wrapped in <> is a needed argument.
 
 * `/bigbrother whitelist <IP>` | Whitelists the IP (bypasses suspicious behavior module)
 * `/bigbrother blacklist <IP>` | Blacklists the IP (prevents the IP from joining)
-
+* `/bigbrother reload` | Reloads the plugin or parts of the plugin
 
 ## Permissions
 
@@ -24,6 +24,7 @@ Anything wrapped in <> is a needed argument.
 * bb.ipcheck | Gives permission to use `/ipcheck <player>`
 * bb.admin | Gives permission to use `/bigbrother whitelist <IP>`
 * bb.admin | Gives permission to use `/bigbrother blacklist <IP>`
+* bb.admin | Gives permission to use `/bigbrother reload`
 
 ### Admin & Bypass permission (SOON)
 * bb.admin | Gives all bypasses
