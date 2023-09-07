@@ -4,7 +4,7 @@ Here you can find out how to modify or create your own dataset that the machine 
 
 **If anything in this file is vague or too advanced feel free to contact support to walk you through it in easier to understand language!**
 
-## CSV dataset layout
+## CSV dataset layout (The basics)
 
 The CSV dataset layout is extremely easy. If you open it with a standard text-editor it will look somewhat like this:
 ```
