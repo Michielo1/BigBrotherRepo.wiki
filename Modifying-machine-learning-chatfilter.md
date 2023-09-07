@@ -28,12 +28,12 @@ We catch and ignore the entries with the following issues in your dataset:
 * Having multiple comma's in an entry
 * Having duplicates entries in your dataset
 
-If you rather delete all incorrect entries instead of ignoring them, you can change a value in the `advanced_config.yml` and we will automatically delete incorrect entries instead of ignore them for you. To learn more about this click here (SOON), please keep in mind doing this can be buggy and can incorrectly delete entries, having a backup is highly recommended.
+If you rather delete all incorrect entries instead of ignoring them, you can change a value in the `advanced_config.yml` and we will automatically delete incorrect entries instead of ignore them for you. To learn more about this click [here](https://github.com/Michielo1/BigBrotherRepo/wiki/Advanced-Configuration#advanced-machine-learning-chatcontrol-configuration), please keep in mind doing this can be buggy and can incorrectly delete entries, having a backup is highly recommended.
 
 ## Using a different file for the dataset
 
-The standard file used for the dataset is ChatModel.csv. If you would like to use a completely different file you can change this in the `advanced_config.yml`. To learn more about this click here (SOON).
+The standard file used for the dataset is ChatModel.csv. If you would like to use a completely different file you can change this in the `advanced_config.yml`. To learn more about this click [here](https://github.com/Michielo1/BigBrotherRepo/wiki/Advanced-Configuration#advanced-machine-learning-chatcontrol-configuration).
 
 ## Modifying the classification matching value
 
-How a sentence is classified differs from version to version to hopefully allow a consistent and correct classification. In the `advanced_config.yml` you can change the % of a sentence has to be classified as 'bad'. To learn more about this click here (SOON).
+How a sentence is classified differs from version to version to hopefully allow a consistent and correct classification. In the `advanced_config.yml` you can change the % of a sentence has to be classified as 'bad'. To learn more about this click [here](https://github.com/Michielo1/BigBrotherRepo/wiki/Advanced-Configuration#advanced-machine-learning-chatcontrol-configuration).
