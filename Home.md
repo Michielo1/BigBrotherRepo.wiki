@@ -13,6 +13,7 @@ Here you can find everything you need to know about BigBrother.
 * [Permissions](https://github.com/Michielo1/BigBrotherRepo/wiki/Commands-&-Permissions#permissions)
 
 ### Advanced
+* [Advanced configuration](https://github.com/Michielo1/BigBrotherRepo/wiki/Advanced-Configuration)
 * [Modifying machine learning chatfilter](https://github.com/Michielo1/BigBrotherRepo/wiki/Modifying-machine-learning-chatfilter)
 
 ***
