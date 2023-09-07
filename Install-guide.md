@@ -21,6 +21,8 @@ Supported punishment plugins:
 * [Litebans](https://www.spigotmc.org/resources/litebans.3715/)
 * [AdvancedBans](https://www.spigotmc.org/resources/advancedban.8695/)
 
+If BigBrother refuses to use any of the above plugins, please check out the [advanced configuration](https://github.com/Michielo1/BigBrotherRepo/wiki/Advanced-Configuration) where you can force BigBrother to use any of the plugins stated above.
+
 ***
 
 ## Module Configuration
