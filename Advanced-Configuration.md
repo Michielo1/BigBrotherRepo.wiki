@@ -1,6 +1,6 @@
 # Advanced Configuration
 
-This page will walk you through all the settings in the advanced_config.yml file. Please note that any changes will only take affect after a restart, as non of the settings in the advanced_config.yml are meant to be changed on the go (as it can lead to errors and even crashes). We highly recommend testing out the plugin after changing something in this file.
+This page will walk you through all the settings in the advanced_config.yml file. Please note that any changes will only take affect after a restart, as none of the settings in the advanced_config.yml are meant to be changed on the go (as it can lead to errors and even crashes). We highly recommend testing out the plugin after changing something in this file.
 
 **If anything in this file is vague or too advanced feel free to contact support to walk you through it in easier to understand language!**
 
