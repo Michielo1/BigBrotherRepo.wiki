@@ -9,6 +9,8 @@ There is a lot of content on this page but don't get overwhelmed just quite yet!
 
 In the sidebar you can find the shortcuts to any specific section. If you need help you can always contact support [here](https://discord.gg/XkDPdEfcQJ).
 
+**NOTE: This wiki has been made for version 1.2.x! If you have a lower version, UPDATE. If you have a higher version, this guide may be dated.**
+
 ***
 
 ## Install latest version
@@ -24,6 +26,31 @@ Supported punishment plugins:
 If BigBrother refuses to use any of the above plugins, please check out the [advanced configuration](https://github.com/Michielo1/BigBrotherRepo/wiki/Advanced-Configuration) where you can force BigBrother to use any of the plugins stated above.
 
 ***
+
+## API Configuration
+
+Before we start with the Module Configuration and fully configure what the plugin does and how it works, we need to set up the API used by BigBrother. 
+
+In the config.yml file the API configuration section will look similar to this:
+```
+# Here you can set up what API will be used!
+API:
+  # Modes: ["Kauri", "Proxycheck"]
+  mode: "Kauri"
+  license:
+    # For kauri this is optional, in that case there are a free 20k queries a month
+    # Exceeding the monthly/daily limit can cause errors and means BigBrother is unable to keep anti-vpn functionality working
+    key: ""
+```
+
+we support [KauriVPN](https://funkemunky.cc/shop) and [Proxycheck](https://proxycheck.io/). KauriVPN supports up to 20.000 queries a month for free, so if you do not have that active of a server you may not even have to change the mode. If you need over 20.000 queries a month or want to use proxycheck, you need to set the `mode` setting to the service you would like to use and the `license key` value to your API key.
+
+The API will get used for:
+- VPN detection (Fully)
+- Suspicious behavior detection (Extra)
+- Alt detection (Extra)
+
+Note that where it says 'Extra', the module or mode will still work but with degraded accuracy.
 
 ## Module Configuration
 
@@ -50,7 +77,7 @@ First of all we need to decide if we want chatcontrol to be enabled or disabled,
 After that we can choose the module `mode`, BigBrother supports both hardcoded chatcontrol and machine learning chatcontrol. Machine learning works with datasets which you can modify or replace. The dataset **ChatModel.csv** will have been generated in `plugins/BigBrother/chatcontrol`. Hardcoded works with a regex system using a list of blocked words. The hardcoded mode will generate **blocked-words.yml** in `plugins/BigBrother/chatcontrol`. 
 
 Please note the standard **ChatModel.csv** was made for English and may falsely flag messages as insults! 
-In this repository you can find the latest **ChatModel.csv** [Here](https://github.com/Michielo1/BigBrotherRepo/blob/master/resources/chatcontrol/ChatModel.csv).
+In this repository you can find the latest **ChatModel.csv** [Here](https://github.com/Michielo1/BigBrotherRepo/blob/master/resources/chatcontrol/ChatModel.csv). (**NOTE: Since 1.2.0 the newest ChatModel.csv will get downloaded at plugin startup!**)
 
 After that there are a number of other configuration options that we can change. the `discord_alert` value decides if a discord log message will be sent through the discord webhook. The `punishment` options are if a player gets caught insulting or swearing and are pretty self-explanatory.
 
@@ -61,8 +88,8 @@ Next is the alt-detection configuration. This will look similar to this:
 ```
   alt-detection:
     enabled: true
-    # Modes: ["IP"] (Another mode is being worked on)
-    mode: "IP"
+    # Modes: ["IP", "Location"]
+    mode: "Location"
     discord_alert: true
     # The punishment will only go in effect when an alt is currently online
     # This does not prevent the player from having an alt online at a different time
@@ -78,18 +105,14 @@ Many of the same options with the same meanings as in the ChatControl configurat
 
 **NOTE** The alt-detection will get a rework later on, and currently it is not supported to allow 2 or 3 players from the same IP online before triggering the punishment.
 
+
 ### Anti-vpn
 
 Next up is the anti-vpn configuration. 
 ```
+  # Please note that this will only work if the API works!
   anti-vpn:
     enabled: true
-    # Modes: ["kauri", "proxycheck"]
-    mode: "kauri"
-    license:
-      # For kauri this is optional, in that case there are a free 20k queries a month
-      # Exceeding the monthly/daily limit can cause errors and means BigBrother is unable to keep anti-vpn functionality working
-      key: ""
     discord_alert: true
     punishment:
       enabled: true
@@ -100,7 +123,6 @@ Next up is the anti-vpn configuration.
 ```
 For the options `enabled`, `discord_alert` and the `punishment` options you may need to take a look at the ChatControl part of this guide as these have the same meaning and will not be discussed again. 
 
-For the anti-vpn module we support [KauriVPN](https://funkemunky.cc/shop) and [Proxycheck](https://proxycheck.io/). KauriVPN supports up to 20.000 queries a month for free, so if you do not have that active of a server you may not even have to change the mode. If you need over 20.000 queries a month or want to use proxycheck, you need to set the `mode` setting to the service you would like to use and the `license key` value to your API key.
 
 ### Suspicious Behavior
 
