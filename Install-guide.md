@@ -9,7 +9,7 @@ There is a lot of content on this page but don't get overwhelmed just quite yet!
 
 In the sidebar you can find the shortcuts to any specific section. If you need help you can always contact support [here](https://discord.gg/XkDPdEfcQJ).
 
-**NOTE: This wiki has been made for version 1.2.x! If you have a lower version, UPDATE. If you have a higher version, this guide may be dated.**
+**NOTE: This wiki has been made for version 1.3.x! If you have a lower version, UPDATE. If you have a higher version, this guide may be dated.**
 
 ***
 
@@ -47,14 +47,14 @@ we support [KauriVPN](https://funkemunky.cc/shop) and [Proxycheck](https://proxy
 
 The API will get used for:
 - VPN detection (Fully)
-- Suspicious behavior detection (Extra)
+- Suspicious permission detection (Extra)
 - Alt detection (Extra)
 
 Note that where it says 'Extra', the module or mode will still work but with degraded accuracy.
 
 ## Module Configuration
 
-The config.yml file contains the basic configuration for BigBrother. You will be able to find the different modules, a discord webhook and commands in here.
+The config.yml file contains the basic configuration for BigBrother. You will be able to find the different modules, a discord webhook and commands in here. If you are looking to also set up the bungee-hook to ensure alerts are broadcasted over the entire network, please see <SOON>.
 
 ### ChatControl
 Let's first set up chatcontrol which is in the Modules part of the configuration. It will look similar to this:
@@ -94,16 +94,16 @@ Next is the alt-detection configuration. This will look similar to this:
     # The punishment will only go in effect when an alt is currently online
     # This does not prevent the player from having an alt online at a different time
     punishment:
-      enabled: false
+      enabled: true
       # Modes: ["kick", "ban"]
       mode: "kick"
       # Durations are only applicable for the mute and ban mode
       duration: 10m
+      # How many alts are allowed to be online before the player joining will get punished
+      amount_of_alts: 2
 ```
 
-Many of the same options with the same meanings as in the ChatControl configuration are available such as `enabled`, `discord_alert` and the `punishment` options. Note that for the `mode` option we currently only support *'IP'* so make sure to leave that unchanged. Also note that the `punishment mode` will only be triggered **if another alt is online**.
-
-**NOTE** The alt-detection will get a rework later on, and currently it is not supported to allow 2 or 3 players from the same IP online before triggering the punishment.
+Many of the same options with the same meanings as in the ChatControl configuration are available such as `enabled`, `discord_alert` and the `punishment` options. Note that for the `mode` option we currently only support *'IP'* so make sure to leave that unchanged. The `amount_of_alts` decides how many detected alts can be online at any given moment, if this is exceeded a new login attempt will be stopped but the players already online won't notice anything.
 
 
 ### Anti-vpn
@@ -129,12 +129,14 @@ For the options `enabled`, `discord_alert` and the `punishment` options you may 
 The last module currently available is the suspicious behavior module. This will look similar to:
 ```
   suspicious_behavior:
-    enabled: true
-    # Modes: [Permission] (Another mode is being worked on)
-    mode: "Permission"
-    discord_alert: true
+    permission:
+      enabled: true
+      discord_alert: true
+    rogue:
+      enabled: true
+      discord_alert: true
 ```
-Currently we only support the **Permission** `mode`. You are unable to set a punishment for this as we blacklist anyone that triggers this. This mode blacklists any IP that tries to log in to a player with OP or the '*' permission. If your server is in `online-mode` you can probably **disable** this module. This is mostly an extra safety buffer for servers that have `online-mode` to `false`.
+This module is split up in the `permission` and `rogue` sections. These sections will blacklists an IP that BigBrother deems suspicious. The permission mode will detect suspicious login attempts into an account with OP or the '*' permission. If your server is in `online-mode` you can probably **disable** this module. This is mostly an extra safety buffer for servers that have `online-mode` to `false`. The rogue mode triggers when a staff member (including with OP or with the '*' permission) rapidly bans, kicks, kills, mutes and/or gives players OP. If multiple of these events happen after each other, the player doing it will be blacklisted. This can give an added layer of security for servers but can also mean a legitimate staffmember might be blacklisted by accident.
 
 ***
 
