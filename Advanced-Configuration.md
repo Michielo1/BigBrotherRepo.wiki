@@ -71,3 +71,17 @@ ipcheck:
 This advanced option decides how to handle the IP's returned in the `/ipcheck` command. If `tag_vpns` is `true` BigBrother will add a "(VPN)" tag after the IP to clearly note the IP as a VPN. 
 
 There are 2 methods to do this, it can either happen from the cache which means it does not require any api requests (with the value being `cache`) or it can happen throught the `full` method in which the IP is checked again using a new api request. **Please note that having this on full can cause A LOT of requests, each IP used will get a new API request**. If a user has been logging in with vpn's that automatically connect and change this can lead to the user having tens of different IP addresses that are linked to the user, which would all get a new API request if  the mode is on full.
+
+## Discord Advanced Configuration
+
+In the discord_webhook configuration you can toggle certain aspects of the Discord log message (note that this does need to be enabled in config.yml first).
+```
+discord_webhook:
+  ip_log: true
+  country_log: true
+  city_log: true
+  isp_log: true
+  longtitude_log: true
+  latitude_log: true
+```
+To disable certain aspects, just change `true` to `false`.
